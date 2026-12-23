@@ -1,4 +1,4 @@
-<h1>Hi there, I'm Jaehoon 👋</h1>
+<h1>Hi there, I'm Jaehoon Jeong 👋</h1>
 <p>
   <strong>Cloud Engineer</strong><br>
   Building and operating cloud infrastructure, hybrid networks, and operational automation.
